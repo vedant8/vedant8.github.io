@@ -109,7 +109,9 @@ I work on large-scale data analysis and instrumentation development in high-ener
     </div>
   </div>
 </div>
+
 ---
+
 ## Off-Grid & Hybrid Power Systems
 
 <div id="ice-calibration" class="research-card" data-aos="fade-up">
