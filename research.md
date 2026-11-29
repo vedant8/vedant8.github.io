@@ -117,7 +117,7 @@ I work on large-scale data analysis and instrumentation development in high-ener
 <div id="ice-calibration" class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container" style="max-width: 100%;">
-      <img src="{{ '/assets/images/SolarPanels.jpeg' | relative_url }}" alt="Solar Panels in Antarctica">
+      <img src="{{ '/assets/images/SolarPanels.jpg' | relative_url }}" alt="Solar Panels in Antarctica">
       <div class="figure-caption">
         <strong>Hybrid Power in Antarctica:</strong> High-efficiency photovoltaic arrays augment station power capacity during the 24-hour austral summer daylight. Credits: VB, IceCube/NSF.
       </div>
