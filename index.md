@@ -1,5 +1,5 @@
 ---
-title: "About Me"
+title: ""
 permalink: /
 layout: custom-default
 author_profile: true
