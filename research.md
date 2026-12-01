@@ -10,7 +10,7 @@ I work on large-scale data analysis and instrumentation development in high-ener
   <a href="#astroparticle" class="research-pill"><i class="fas fa-atom"></i> Astroparticle Physics with Cosmic Neutrinos</a>
   <a href="#instrumentation" class="research-pill"><i class="fas fa-microchip"></i> Instrumentation Development for IceCube-Gen2</a>
   <a href="#ice-calibration" class="research-pill"><i class="fas fa-camera"></i> South Pole Ice Imaging and Calibration</a>
-  <a href="#solarpanels" class="research-pill"><i class="fa-regular fa-sun"></i> Off-grid and hybrid power systems</a>
+  <a href="#solarpanels" class="research-pill"><i class="fas fa-sun"></i> Off-grid and hybrid power systems</a>
 </div>
 
 ---
