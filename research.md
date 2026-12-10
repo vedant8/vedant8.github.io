@@ -4,6 +4,8 @@ permalink: /research/
 layout: custom-default
 author_profile: true
 ---
+<section id="research">
+  <h2 style="margin-top: 0;">Research</h2>
 I work on large-scale data analysis and instrumentation development in high-energy astrophysics, with a focus on particle detection and signal processing. My recent collaborations include work on the [IceCube](https://icecube.wisc.edu/) Neutrino Observatory at the South Pole. I am particularly interested in measurements of the astrophysical neutrino spectrum and what this tells us about cosmic ray accelerators from a multimessenger perspective.
 
 <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem;">
@@ -128,4 +130,5 @@ I work on large-scale data analysis and instrumentation development in high-ener
       Antarctica provides an ideal testbed for ruggedized off-grid and hybrid power systems that supplement existing diesel generators and reduce extreme-logistics fuel demand. Low ambient temperatures increase photovoltaic cell efficiency, while continuous 24-hour sunlight during the austral summer enables reliable power generation. I am interested in applying my field experience with polar photovoltaics to engineer resilient, autonomous power systems for remote instrumentation and off-grid sites in harsh environments.
     </p>
   </div>
-</div
+</div>
+</section>

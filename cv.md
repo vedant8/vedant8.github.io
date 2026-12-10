@@ -4,7 +4,8 @@ permalink: /cv/
 layout: custom-default
 author_profile: true
 ---
-
+<section id="cv">
+  <h2 style="margin-top: 0;">CV</h2>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem;" data-aos="fade-up">
   <p style="margin: 0; color: #475569;">
     Download a full copy of my academic CV or view it directly below.
@@ -35,3 +36,4 @@ author_profile: true
     </div>
   </object>
 </div>
+</section>

@@ -4,7 +4,8 @@ permalink: /outreach/
 layout: custom-default
 author_profile: true
 ---
-
+<section id="outreach">
+  <h2 style="margin-top: 0;">Outreach</h2>
 <!-- Intro Hook: Why Neutrinos Are Weird -->
 <div class="research-card" style="background: linear-gradient(135deg, #f8fafc 0%, #f0f7f7 100%); border-color: #cfe3e3;" data-aos="fade-up">
   <div style="flex: 1 1 100%;">
@@ -82,7 +83,7 @@ author_profile: true
       Whenever I mention traveling to the South Pole, the first questions are rarely about physics and space. It's difficult to describe your first breath of air at 9000 ft and minus 40 degrees, knifing through your lungs. I've met some of the most fascinating people I know in Antarctica, a wild land outside of regular life.
     </p>
     <p style="margin-bottom: 0;">
-      Sharing behind-the-scenes stories from Antarctic field seasons is one of my favorite ways to show students that science isn't just staring at computer screens. Sometimes, it’s a team adventure across the globe.
+      Sharing behind-the-scenes stories from Antarctic field operations is one of my favorite ways to show students that science isn't just staring at computer screens. Sometimes, it’s a team adventure across the globe.
     </p>
   </div>
 </div>
@@ -92,7 +93,7 @@ author_profile: true
 <!-- Speaking & Classroom Invite -->
 <div class="research-card" style="background: #fbfaf5; border-color: #efe9d5;" data-aos="fade-up">
   <div style="flex: 1 1 100%;">
-    <h3 style="margin-top: 0; color: #1e293b;"><i class="fas fa-paper-plane" style="color: #157878; margin-right: 0.4rem;"></i> Want to Chat Neutrinos?</h3>
+    <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-paper-plane" style="color: #157878; margin-right: 0.4rem;"></i> Want to Chat Neutrinos?</h3>
     <p style="margin-top: 0; margin-bottom: 1.1rem;">
       Whether you’re organizing a classroom Q&amp;A, an astronomy club night, a science festival booth, or a podcast chat, I’m always happy to join in person around Salt Lake City or zoom in virtually from anywhere.
     </p>
@@ -106,3 +107,4 @@ author_profile: true
     </div>
   </div>
 </div>
+</section>
