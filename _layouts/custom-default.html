@@ -38,6 +38,36 @@
         background: rgba(21, 120, 120, 0.08);
         border-radius: 0 4px 4px 0;
       }
+      .fast-travel-nav .sub-nav {
+        list-style: none;
+        margin: 0;
+        padding: 0 0 0 0.85rem;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.25s ease, opacity 0.2s ease, margin 0.2s ease;
+      }
+
+      .fast-travel-nav .sub-nav.open {
+        max-height: 220px;
+        opacity: 1;
+        margin: 0.25rem 0 0.5rem 0;
+      }
+
+      .fast-travel-nav .sub-nav li a {
+        display: block;
+        font-size: 0.82rem;
+        padding: 0.22rem 0.5rem;
+        color: #64748b;
+        border-left: 2px solid #e2e8f0;
+        text-decoration: none;
+      }
+
+      .fast-travel-nav .sub-nav li a.active {
+        color: #157878;
+        font-weight: 600;
+        border-left-color: #157878;
+      }
     </style>
   </head>
 
@@ -55,10 +85,10 @@
 
         <a href="{{ '/#research' | relative_url }}" data-section="research">Research</a>
         <ul class="sub-nav" data-parent="research">
-          <li><a href="{{ '/#astroparticle' | relative_url }}" data-sub="astroparticle">Cosmic Neutrinos</a></li>
-          <li><a href="{{ '/#instrumentation' | relative_url }}" data-sub="instrumentation">IceCube-Gen2</a></li>
-          <li><a href="{{ '/#ice-calibration' | relative_url }}" data-sub="ice-calibration">Ice Calibration</a></li>
-          <li><a href="{{ '/#solarpanels' | relative_url }}" data-sub="solarpanels">Hybrid Power</a></li>
+          <li><a href="{{ '/#astroparticle' | relative_url }}" data-sub="astroparticle">Astroparticle Physics with Cosmic Neutrinos</a></li>
+          <li><a href="{{ '/#instrumentation' | relative_url }}" data-sub="instrumentation">Instrumentation Development for IceCube-Gen2</a></li>
+          <li><a href="{{ '/#ice-calibration' | relative_url }}" data-sub="ice-calibration">South Pole Ice Imaging and Calibration</a></li>
+          <li><a href="{{ '/#solarpanels' | relative_url }}" data-sub="solarpanels">Off-grid and hybrid power systems</a></li>
         </ul>
 
         <a href="{{ '/#outreach' | relative_url }}" data-section="outreach">Outreach</a>

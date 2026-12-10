@@ -9,13 +9,13 @@ author_profile: true
 
 I work on large-scale data analysis and instrumentation development in high-energy astrophysics, with a focus on particle detection and signal processing. My recent collaborations include work on the [IceCube](https://icecube.wisc.edu/) Neutrino Observatory at the South Pole. I am particularly interested in measurements of the astrophysical neutrino spectrum and what this tells us about cosmic ray accelerators from a multimessenger perspective.
 
-<div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem;">
+<!-- <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem;">
 <a href="#astroparticle" class="research-pill"><i class="fas fa-atom"></i> Astroparticle Physics with Cosmic Neutrinos</a>
 <a href="#instrumentation" class="research-pill"><i class="fas fa-microchip"></i> Instrumentation Development for IceCube-Gen2</a>
 <a href="#ice-calibration" class="research-pill"><i class="fas fa-camera"></i> South Pole Ice Imaging and Calibration</a>
 <a href="#solarpanels" class="research-pill"><i class="fas fa-sun"></i> Off-grid and hybrid power systems</a>
 </div>
-
+ -->
 ---
 
 <div id="nobel" class="research-card" data-aos="fade-up">
@@ -34,8 +34,8 @@ Building on the Nobel-recognized discovery of high-energy astrophysical neutrino
 
 ---
 
-## Astroparticle Physics with Cosmic Neutrinos
-
+<!-- ## Astroparticle Physics with Cosmic Neutrinos -->
+## <i class="fas fa-atom" style="margin-right: 0.45rem;"></i> Astroparticle Physics with Cosmic Neutrinos
 <div id="astroparticle" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container">
@@ -60,8 +60,8 @@ My research focuses on isolating astrophysical neutrino signals in IceCube data 
 
 ---
 
-## Instrumentation Development for IceCube-Gen2
-
+<!-- ## Instrumentation Development for IceCube-Gen2 -->
+## <i class="fas fa-microchip" style="margin-right: 0.45rem;"></i> Instrumentation Development for IceCube-Gen2
 <div id="instrumentation" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container">
@@ -83,8 +83,8 @@ I have contributed to modeling, design, testing, and firmware development for th
 
 ---
 
-## South Pole Ice Imaging and Calibration
-
+<!-- ## South Pole Ice Imaging and Calibration -->
+## <i class="fas fa-camera" style="margin-right: 0.45rem;"></i> South Pole Ice Imaging and Calibration
 <div id="ice-calibration" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container" style="max-width: 100%;">
@@ -107,8 +107,8 @@ I lead the image-based geometry and optical calibration of South Pole ice using 
 
 ---
 
-## Off-Grid & Hybrid Power Systems
-
+<!-- ## Off-Grid & Hybrid Power Systems -->
+## <i class="fas fa-sun" style="margin-right: 0.45rem;"></i> Off-Grid & Hybrid Power Systems
 <div id="solarpanels" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container" style="max-width: 100%;">
