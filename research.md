@@ -21,7 +21,7 @@ I work on large-scale data analysis and instrumentation development in high-ener
 <div id="nobel" class="research-card" data-aos="fade-up">
 <div style="flex: 2 1 380px;">
 <div style="display: flex; align-items: flex-start; gap: 0.85rem; border-left: 4px solid #c59b27; background: #fbfaf5; border-top: 1px solid #efe9d5; border-right: 1px solid #efe9d5; border-bottom: 1px solid #efe9d5; padding: 0.85rem 1.1rem; border-radius: 0 8px 8px 0; margin-bottom: 1.25rem; font-size: 0.95rem; line-height: 1.55;">
-<img src="{{ '/assets/images/Nobel_Prize.png' | relative_url }}" alt="Nobel Prize Medal" style="width: 40px; height: 40px; object-fit: contain; flex-shrink: 0; margin-top: 2px;">
+<img src="/assets/images/Nobel_Prize.png" alt="Nobel Prize Medal" style="width: 40px; height: 40px; object-fit: contain; flex-shrink: 0; margin-top: 2px;">
 <div>
 <span style="display: inline-block; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.78rem; color: #9a7414; margin-bottom: 0.2rem;">
 2026 Nobel Prize in Physics &bull; IceCube Collaboration
@@ -39,7 +39,7 @@ Building on the Nobel-recognized discovery of high-energy astrophysical neutrino
 <div id="astroparticle" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container">
-<img src="{{ '/assets/images/EnergySpectrum.png' | relative_url }}" alt="Cosmic Neutrino Energy Spectrum">
+<img src="/assets/images/EnergySpectrum.png" alt="Cosmic Neutrino Energy Spectrum">
 <div class="figure-caption">
 <strong>Spectral Curvature:</strong> IceCube's fit to neutrino spectral data, revealing deviations from a single unbroken power law. We observe that the flux is much higher than the most luminous resolved sources, implying that the bulk of neutrino sources are still unresolved. <a href="https://doi.org/10.1103/2gh9-d4q7" target="_blank" rel="noopener noreferrer">DOI</a>
 </div>
@@ -65,7 +65,7 @@ My research focuses on isolating astrophysical neutrino signals in IceCube data 
 <div id="instrumentation" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container">
-<img src="{{ '/assets/images/LOM_deployment.JPG' | relative_url }}" alt="LOM Deployment in Antarctica">
+<img src="/assets/images/LOM_deployment.JPG" alt="LOM Deployment in Antarctica">
 <div class="figure-caption">
 <strong>Long Optical Module (LOM):</strong> Candidate IceCube-Gen2 optical sensor deployed during the 2025–26 Antarctic field season. Credits: Yuya Makino, IceCube/NSF.
 </div>
@@ -88,7 +88,7 @@ I have contributed to modeling, design, testing, and firmware development for th
 <div id="ice-calibration" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container" style="max-width: 100%;">
-<img src="{{ '/assets/images/mDOM_descent.jpeg' | relative_url }}" alt="Module Deployment in Antarctica">
+<img src="/assets/images/mDOM_descent.jpeg" alt="Module Deployment in Antarctica">
 <div class="figure-caption">
 <strong>In-Ice Camera Calibration:</strong> The multi-PMT mDOM descending into a South Pole borehole to map refreeze geometry. The disco-ball appearance of an mDOM is due to the 24 photomultiplier tubes (PMTs) arrayed around its surface. Credits: Yuya Makino, IceCube/NSF.
 </div>
@@ -112,7 +112,7 @@ I lead the image-based geometry and optical calibration of South Pole ice using 
 <div id="solarpanels" class="research-card" data-aos="fade-up">
 <div class="card-media">
 <div class="figure-container" style="max-width: 100%;">
-<img src="{{ '/assets/images/SolarPanels.JPG' | relative_url }}" alt="Solar Panels in Antarctica">
+<img src="/assets/images/SolarPanels.JPG" alt="Solar Panels in Antarctica">
 <div class="figure-caption">
 <strong>Hybrid Power in Antarctica:</strong> High-efficiency photovoltaic arrays augment station power capacity during the 24-hour austral summer daylight. Credits: VB, IceCube/NSF.
 </div>

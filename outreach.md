@@ -31,7 +31,7 @@ author_profile: true
 <div class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
-      <img src="{{ '/assets/images/icecube_detector.jpg' | relative_url }}" alt="The IceCube Neutrino Observatory.">
+      <img src="/assets/images/icecube_detector.jpg" alt="The IceCube Neutrino Observatory.">
       <div class="figure-caption">
         <strong>The IceCube Neutrino Observatory</strong>  Credits: The IceCube Collaboration
       </div>
@@ -52,7 +52,7 @@ author_profile: true
 <div class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
-      <img src="{{ '/assets/images/Outreach_1.jpg' | relative_url }}" alt="">
+      <img src="/assets/images/Outreach_1.jpg" alt="">
       <div class="figure-caption">
         <strong>Public Talks:</strong> Presenting IceCube to WI State Rep. Francesca Hong. Credits:Dr. A. King-Klemperer.
       </div>
@@ -71,7 +71,7 @@ author_profile: true
 <div class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
-      <img src="{{ '/assets/images/LC130.jpg' | relative_url }}" alt="">
+      <img src="/assets/images/LC130.jpg" alt="">
       <div class="figure-caption">
         <strong>Life at 90° South:</strong> Life and science at the South Pole. Credits: Michael Rayne, IceCube/NSF.
       </div>
