@@ -4,7 +4,9 @@ permalink: /outreach/
 layout: custom-default
 author_profile: true
 ---
-<section id="outreach"><h2 style="margin-top: 0;">Outreach</h2>
+
+<section id="outreach">
+<h2 style="margin-top: 0;">Outreach</h2>
 <!-- Intro Hook: Why Neutrinos Are Weird -->
 <div class="research-card" style="background: linear-gradient(135deg, #f8fafc 0%, #f0f7f7 100%); border-color: #cfe3e3;" data-aos="fade-up">
   <div style="flex: 1 1 100%;">

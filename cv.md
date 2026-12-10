@@ -4,6 +4,7 @@ permalink: /cv/
 layout: custom-default
 author_profile: true
 ---
+
 <section id="cv">
 <h2 style="margin-top: 0;">CV</h2>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem;" data-aos="fade-up">

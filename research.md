@@ -4,6 +4,7 @@ permalink: /research/
 layout: custom-default
 author_profile: true
 ---
+
 <section id="research">
 <h2 style="margin-top: 0;">Research</h2>
 I work on large-scale data analysis and instrumentation development in high-energy astrophysics, with a focus on particle detection and signal processing. My recent collaborations include work on the [IceCube](https://icecube.wisc.edu/) Neutrino Observatory at the South Pole. I am particularly interested in measurements of the astrophysical neutrino spectrum and what this tells us about cosmic ray accelerators from a multimessenger perspective.
