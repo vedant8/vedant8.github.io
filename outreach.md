@@ -49,7 +49,7 @@ author_profile: true
 
 ---
 
-## <i class="fas fa-microphone-alt" style="margin-right: 0.45rem;"></i> Public Talks &amp; Astronomy Nights
+## <i class="fas fa-microphone-alt" style="margin-right: 0.45rem;"></i> Public Talks
 <!-- Card 2: Public Talks & Astronomy Nights -->
 <div id="TalksWorkshops" class="research-card" data-aos="fade-up">
   <div class="card-media">

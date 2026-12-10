@@ -50,14 +50,25 @@
 
     <div style="display: flex; min-height: 100vh;">
       <!-- Sticky Fast-Travel Sidebar -->
-      <nav class="fast-travel-nav" aria-label="Section navigation" style="width: 220px; flex-shrink: 0; background: #f5f5f5; padding: 2rem 1.25rem; position: sticky; top: 0; height: 100vh; border-right: 1px solid #e5e5e5;">
-        <h2 style="font-size: 1.35rem; margin-top: 0; margin-bottom: 1.5rem; color: #157878;">Menu</h2>
-        <ul style="list-style: none; padding: 0; line-height: 2;">
-          <li><a href="{{ '/#about' | relative_url }}" data-section="about">About</a></li>
-          <li><a href="{{ '/#research' | relative_url }}" data-section="research">Research</a></li>
-          <li><a href="{{ '/#outreach' | relative_url }}" data-section="outreach">Outreach</a></li>
-          <li><a href="{{ '/#cv' | relative_url }}" data-section="cv">CV</a></li>
+      <nav class="fast-travel-nav">
+        <a href="{{ '/#about' | relative_url }}" data-section="about">About</a>
+
+        <a href="{{ '/#research' | relative_url }}" data-section="research">Research</a>
+        <ul class="sub-nav" data-parent="research">
+          <li><a href="{{ '/#astroparticle' | relative_url }}" data-sub="astroparticle">Cosmic Neutrinos</a></li>
+          <li><a href="{{ '/#instrumentation' | relative_url }}" data-sub="instrumentation">IceCube-Gen2</a></li>
+          <li><a href="{{ '/#ice-calibration' | relative_url }}" data-sub="ice-calibration">Ice Calibration</a></li>
+          <li><a href="{{ '/#solarpanels' | relative_url }}" data-sub="solarpanels">Hybrid Power</a></li>
         </ul>
+
+        <a href="{{ '/#outreach' | relative_url }}" data-section="outreach">Outreach</a>
+        <ul class="sub-nav" data-parent="outreach">
+          <li><a href="{{ '/#IceCubeDetector' | relative_url }}" data-sub="IceCubeDetector">Chasing Ghosts at the South Pole</a></li>
+          <li><a href="{{ '/#TalksWorkshops' | relative_url }}" data-sub="talks-workshops">Public Talks</a></li>
+          <li><a href="{{ '/#SouthPoleStories' | relative_url }}" data-sub="talks-workshops">Stories from the Bottom of the World</a></li>
+        </ul>
+
+        <a href="{{ '/#cv' | relative_url }}" data-section="cv">CV</a>
       </nav>
 
       <!-- Main Content Column -->
