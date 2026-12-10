@@ -53,9 +53,11 @@ If you want the technical side of what I build and analyze, jump down to <a href
 {% assign section_files = "research.md,outreach.md,cv.md" | split: "," %}
 
 {% for file in section_files %}
-  {% assign p = site.pages | where: "name", file | first %}
-  {% if p %}
-    {{ p.content }}
-    {% unless forloop.last %}<hr class="section-divider">{% endunless %}
-  {% endif %}
+{% assign p = site.pages | where: "name", file | first %}
+{% if p %}
+{{ p.content }}
+{% unless forloop.last %}
+<hr class="section-divider">
+{% endunless %}
+{% endif %}
 {% endfor %}
