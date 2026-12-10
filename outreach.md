@@ -24,11 +24,10 @@ author_profile: true
 
 ---
 
-## Telling our story
-
-
+<!-- ## Telling our story -->
+## <i class="fas fa-tools" style="margin-right: 0.45rem;"></i> Chasing Ghosts at the South Pole
 <!-- Card 1: IceCube -->
-<div class="research-card" data-aos="fade-up">
+<div id="IceCubeDetector" class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
       <img src="/assets/images/icecube_detector.jpg" alt="The IceCube Neutrino Observatory.">
@@ -38,7 +37,7 @@ author_profile: true
     </div>
   </div>
   <div style="flex: 2 1 380px;">
-    <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-tools" style="margin-right: 0.4rem;"></i> Chasing Ghosts at the South Pole</h3>
+    <!-- <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-tools" style="margin-right: 0.4rem;"></i> Chasing Ghosts at the South Pole</h3> -->
     <p style="margin-top: 0;">
       The IceCube Neutrino Observatory is a tour de force of big science in extreme environments. Built over 7 seasons of construction, IceCube consists of over 5000 optical sensors buried in a gigaton of glacial ice.
     </p>
@@ -48,8 +47,11 @@ author_profile: true
   </div>
 </div>
 
+---
+
+## <i class="fas fa-microphone-alt" style="margin-right: 0.45rem;"></i> Public Talks &amp; Astronomy Nights
 <!-- Card 2: Public Talks & Astronomy Nights -->
-<div class="research-card" data-aos="fade-up">
+<div id="TalksWorkshops" class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
       <img src="/assets/images/Outreach_1.jpg" alt="">
@@ -59,16 +61,18 @@ author_profile: true
     </div>
   </div>
   <div style="flex: 2 1 380px;">
-    <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-microphone-alt" style="margin-right: 0.4rem;"></i> Public Talks &amp; Astronomy Nights</h3>
+    <!-- <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-microphone-alt" style="margin-right: 0.4rem;"></i> Public Talks &amp; Astronomy Nights</h3> -->
     <p style="margin-top: 0;">
       I've always enjoyed bringing science from dry journal articles to the people who make it all possible! I love giving interactive talks for government officials, high school classrooms, university clubs, planetariums, and local community groups about how we hunt invisible particles from deep space.
     </p>
   </div>
 </div>
 
+---
 
+## <i class="fas fa-snowflake" style="margin-right: 0.45rem;"></i> Stories from the Bottom of the World
 <!-- Card 3: Live from the South Pole -->
-<div class="research-card" data-aos="fade-up">
+<div id="SouthPoleStories" class="research-card" data-aos="fade-up">
   <div class="card-media">
     <div class="figure-container">
       <img src="/assets/images/LC130.jpg" alt="">
@@ -78,7 +82,7 @@ author_profile: true
     </div>
   </div>
   <div style="flex: 2 1 380px;">
-    <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-snowflake" style="margin-right: 0.4rem;"></i> Stories from the Bottom of the World</h3>
+    <!-- <h3 style="margin-top: 0; color: #157878;"><i class="fas fa-snowflake" style="margin-right: 0.4rem;"></i> Stories from the Bottom of the World</h3> -->
     <p style="margin-top: 0;">
       Whenever I mention traveling to the South Pole, the first questions are rarely about physics and space. It's difficult to describe your first breath of air at 9000 ft and minus 40 degrees, knifing through your lungs. I've met some of the most fascinating people I know in Antarctica, a wild land outside of regular life.
     </p>
